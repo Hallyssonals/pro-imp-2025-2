@@ -16,7 +16,6 @@ public class Exemplo03 {
     }
     System.out.println("\n-----------multiplos");
     for (int i = 3; i < 100; i+=3);
-        int numero
-        System.out.print
+        
     }
 }
